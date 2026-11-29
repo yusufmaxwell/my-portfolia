@@ -517,8 +517,6 @@ $unreadMessages = $unreadQuery->fetch_assoc()["total"];
         <?php else: ?>
 
             <div class="empty-state">
-
-                <div>
                     <i class="fas fa-envelope"></i>
                 </div>
 
